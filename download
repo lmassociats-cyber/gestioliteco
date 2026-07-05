@@ -1,0 +1,5 @@
+PORT=3000
+JWT_SECRET=cambia_este_secreto_por_uno_largo_y_aleatorio
+ADMIN_EMAIL=admin@tuempresa.com
+ADMIN_PASSWORD=cambiaEstaClave123
+ADMIN_NOMBRE=Administrador
